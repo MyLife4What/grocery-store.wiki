@@ -2,7 +2,7 @@
 The service provided the authentication that allows users to buy products from the grocery store.  
 
 ## Common definition
-```python
+```
 Authentication: bearer access token
 Content-Type: application/json
 ```
@@ -18,7 +18,7 @@ Content-Type: application/json
 
 # API examples
 ## get_all_products
-```python
+```
 Request : GET /api/all_products
 Header : Content-type: application/json
 ```
@@ -43,7 +43,7 @@ status code 200
 }
 ```
 ## get_product_by_id
-```python
+```
 Request : GET /api/products/{id}
 Header : Content-type: application/json
 Parameter : Enter id of products:(int)
@@ -59,7 +59,7 @@ status code 200
 }
 ```
 ## get_customer_by_gender
-```python
+```
 Request : GET /api/customers/{gender}
 Header : Content-type: application/json
 Parameter : Enter gender of customers:(str)
@@ -85,16 +85,16 @@ status code 200
 ]
 ```
 ## create_new_customer
-```python
+```
 Request : GET /api/create_new_customer
 ```
 ##### Header: 
-```python
+```
 Content-type: application/json
 Authentication: bearer access token
 ```
 ##### Parameter:
-```python
+```
 Enter id of customer:(int)  
 Enter the name of the customer:(str)
 Enter the gender of the customer:(str)  
